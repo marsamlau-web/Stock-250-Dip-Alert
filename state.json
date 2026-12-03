@@ -152,8 +152,8 @@
     "initialized": true
   },
   "AMGN": {
-    "ath": 478.4800109863281,
-    "ath_date": "2026-11-04",
+    "ath": 482.3999938964844,
+    "ath_date": "2026-12-02",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -441,8 +441,8 @@
     "initialized": true
   },
   "CME": {
-    "ath": 319.3699951171875,
-    "ath_date": "2026-11-16",
+    "ath": 323.6300048828125,
+    "ath_date": "2026-12-02",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -670,8 +670,8 @@
     "initialized": true
   },
   "EMR": {
-    "ath": 170.74000549316406,
-    "ath_date": "2026-10-29",
+    "ath": 172.10000610351562,
+    "ath_date": "2026-12-03",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -891,8 +891,8 @@
     "initialized": true
   },
   "IBE.MC": {
-    "ath": 23.700000762939453,
-    "ath_date": "2026-11-13",
+    "ath": 23.709999084472656,
+    "ath_date": "2026-12-03",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -936,8 +936,8 @@
     "initialized": true
   },
   "IMB.L": {
-    "ath": 3579.0,
-    "ath_date": "2026-12-01",
+    "ath": 3600.0,
+    "ath_date": "2026-12-02",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1282,7 +1282,9 @@
   "MSFT": {
     "ath": 555.7999877929688,
     "ath_date": "2026-11-04",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "MT.AS": {
@@ -1445,8 +1447,8 @@
     "initialized": true
   },
   "OR.PA": {
-    "ath": 455.6000061035156,
-    "ath_date": "2026-11-05",
+    "ath": 457.20001220703125,
+    "ath_date": "2026-12-03",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1490,12 +1492,9 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 419.9100036621094,
-    "ath_date": "2026-10-06",
-    "ath_disarmed": [
-      15,
-      25
-    ],
+    "ath": 472.1400146484375,
+    "ath_date": "2026-12-03",
+    "ath_disarmed": [],
     "initialized": true
   },
   "PEP": {
@@ -1519,8 +1518,8 @@
     "initialized": true
   },
   "PG": {
-    "ath": 173.2899932861328,
-    "ath_date": "2026-11-30",
+    "ath": 174.32000732421875,
+    "ath_date": "2026-12-02",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2194,8 +2193,8 @@
     "initialized": true
   },
   "ZURN.SW": {
-    "ath": 659.0,
-    "ath_date": "2026-11-16",
+    "ath": 661.0,
+    "ath_date": "2026-12-02",
     "ath_disarmed": [],
     "initialized": true
   },
