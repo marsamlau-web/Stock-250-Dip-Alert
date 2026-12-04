@@ -152,8 +152,8 @@
     "initialized": true
   },
   "AMGN": {
-    "ath": 482.3999938964844,
-    "ath_date": "2026-12-02",
+    "ath": 484.44000244140625,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1220,8 +1220,8 @@
     "initialized": true
   },
   "MO": {
-    "ath": 78.9000015258789,
-    "ath_date": "2026-11-16",
+    "ath": 79.08999633789062,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1518,8 +1518,8 @@
     "initialized": true
   },
   "PG": {
-    "ath": 175.14999389648438,
-    "ath_date": "2026-12-03",
+    "ath": 176.02999877929688,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2198,5 +2198,5 @@
     "ath_disarmed": [],
     "initialized": true
   },
-  "last_heartbeat_week": "2026-W48"
+  "last_heartbeat_week": "2026-W49"
 }
