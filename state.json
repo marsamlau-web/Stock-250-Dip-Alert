@@ -891,8 +891,8 @@
     "initialized": true
   },
   "IBE.MC": {
-    "ath": 23.709999084472656,
-    "ath_date": "2026-12-03",
+    "ath": 23.979999542236328,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -936,8 +936,8 @@
     "initialized": true
   },
   "IMB.L": {
-    "ath": 3600.0,
-    "ath_date": "2026-12-02",
+    "ath": 3604.0,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1447,8 +1447,8 @@
     "initialized": true
   },
   "OR.PA": {
-    "ath": 457.20001220703125,
-    "ath_date": "2026-12-03",
+    "ath": 465.1499938964844,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1518,8 +1518,8 @@
     "initialized": true
   },
   "PG": {
-    "ath": 174.32000732421875,
-    "ath_date": "2026-12-02",
+    "ath": 175.14999389648438,
+    "ath_date": "2026-12-03",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1766,8 +1766,8 @@
     "initialized": true
   },
   "SGSN.SW": {
-    "ath": 104.30000305175781,
-    "ath_date": "2026-10-28",
+    "ath": 105.69999694824219,
+    "ath_date": "2026-12-04",
     "ath_disarmed": [],
     "initialized": true
   },
