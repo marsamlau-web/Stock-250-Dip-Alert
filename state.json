@@ -503,8 +503,8 @@
     "initialized": true
   },
   "CS.PA": {
-    "ath": 47.619998931884766,
-    "ath_date": "2026-12-08",
+    "ath": 47.72999954223633,
+    "ath_date": "2026-12-09",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1447,8 +1447,8 @@
     "initialized": true
   },
   "OR.PA": {
-    "ath": 465.1499938964844,
-    "ath_date": "2026-12-04",
+    "ath": 466.75,
+    "ath_date": "2026-12-09",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2193,8 +2193,8 @@
     "initialized": true
   },
   "ZURN.SW": {
-    "ath": 671.2000122070312,
-    "ath_date": "2026-12-08",
+    "ath": 673.0,
+    "ath_date": "2026-12-09",
     "ath_disarmed": [],
     "initialized": true
   },
