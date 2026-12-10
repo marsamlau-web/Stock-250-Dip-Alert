@@ -358,7 +358,8 @@
     "ath": 146.77000427246094,
     "ath_date": "2026-06-18",
     "ath_disarmed": [
-      15
+      15,
+      25
     ],
     "initialized": true
   },
@@ -1011,7 +1012,9 @@
   "JPM": {
     "ath": 365.25,
     "ath_date": "2026-08-12",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "KER.PA": {
@@ -1691,7 +1694,8 @@
     "ath": 255.88999938964844,
     "ath_date": "2026-08-03",
     "ath_disarmed": [
-      15
+      15,
+      25
     ],
     "initialized": true
   },
@@ -2082,8 +2086,8 @@
     "initialized": true
   },
   "V": {
-    "ath": 437.4700012207031,
-    "ath_date": "2026-12-08",
+    "ath": 439.7200012207031,
+    "ath_date": "2026-12-09",
     "ath_disarmed": [],
     "initialized": true
   },
