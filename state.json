@@ -1649,7 +1649,9 @@
   "REP.MC": {
     "ath": 31.540000915527344,
     "ath_date": "2026-09-24",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "RI.PA": {
