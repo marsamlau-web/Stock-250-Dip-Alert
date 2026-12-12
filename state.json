@@ -345,7 +345,9 @@
   "BP.L": {
     "ath": 638.5,
     "ath_date": "2026-10-23",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "BRK-B": {
@@ -691,7 +693,9 @@
   "ENI.MI": {
     "ath": 27.649999618530273,
     "ath_date": "2026-10-23",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "EOG": {
@@ -943,8 +947,8 @@
     "initialized": true
   },
   "IMB.L": {
-    "ath": 3626.0,
-    "ath_date": "2026-12-07",
+    "ath": 3666.0,
+    "ath_date": "2026-12-11",
     "ath_disarmed": [],
     "initialized": true
   },
