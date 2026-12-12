@@ -472,7 +472,9 @@
   "COP": {
     "ath": 154.02999877929688,
     "ath_date": "2026-10-30",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "COST": {
@@ -521,7 +523,9 @@
   "CVX": {
     "ath": 235.77999877929688,
     "ath_date": "2026-10-30",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "DASH": {
@@ -693,7 +697,9 @@
   "EOG": {
     "ath": 165.6649932861328,
     "ath_date": "2026-10-30",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "EQIX": {
@@ -1574,7 +1580,9 @@
   "PM": {
     "ath": 211.4199981689453,
     "ath_date": "2026-11-04",
-    "ath_disarmed": [],
+    "ath_disarmed": [
+      15
+    ],
     "initialized": true
   },
   "PRU.L": {
@@ -1815,7 +1823,8 @@
     "ath": 60.099998474121094,
     "ath_date": "2026-08-31",
     "ath_disarmed": [
-      15
+      15,
+      25
     ],
     "initialized": true
   },
@@ -2204,5 +2213,5 @@
     "ath_disarmed": [],
     "initialized": true
   },
-  "last_heartbeat_week": "2026-W49"
+  "last_heartbeat_week": "2026-W50"
 }
