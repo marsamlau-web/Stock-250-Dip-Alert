@@ -947,8 +947,8 @@
     "initialized": true
   },
   "IMB.L": {
-    "ath": 3666.0,
-    "ath_date": "2026-12-11",
+    "ath": 3692.0,
+    "ath_date": "2026-12-14",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2204,11 +2204,9 @@
     "initialized": true
   },
   "YUM": {
-    "ath": 169.375,
-    "ath_date": "2026-07-07",
-    "ath_disarmed": [
-      15
-    ],
+    "ath": 170.91749572753906,
+    "ath_date": "2026-12-14",
+    "ath_disarmed": [],
     "initialized": true
   },
   "ZURN.SW": {
