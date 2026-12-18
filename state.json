@@ -514,12 +514,9 @@
     "initialized": true
   },
   "CSCO": {
-    "ath": 130.0,
-    "ath_date": "2026-06-04",
-    "ath_disarmed": [
-      15,
-      25
-    ],
+    "ath": 132.10000610351562,
+    "ath_date": "2026-12-18",
+    "ath_disarmed": [],
     "initialized": true
   },
   "CVX": {
@@ -1510,8 +1507,8 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 472.1400146484375,
-    "ath_date": "2026-12-03",
+    "ath": 491.3599853515625,
+    "ath_date": "2026-12-18",
     "ath_disarmed": [],
     "initialized": true
   },
