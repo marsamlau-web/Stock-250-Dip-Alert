@@ -1505,8 +1505,8 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 491.3599853515625,
-    "ath_date": "2026-12-18",
+    "ath": 493.75,
+    "ath_date": "2026-12-21",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1983,8 +1983,8 @@
     "initialized": true
   },
   "TMO": {
-    "ath": 721.6300048828125,
-    "ath_date": "2026-11-09",
+    "ath": 723.469970703125,
+    "ath_date": "2026-12-21",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2210,8 +2210,8 @@
     "initialized": true
   },
   "ZURN.SW": {
-    "ath": 673.0,
-    "ath_date": "2026-12-09",
+    "ath": 678.2000122070312,
+    "ath_date": "2026-12-21",
     "ath_disarmed": [],
     "initialized": true
   },
