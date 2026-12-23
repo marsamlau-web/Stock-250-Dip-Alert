@@ -125,8 +125,8 @@
     "initialized": true
   },
   "ALV.DE": {
-    "ath": 477.20001220703125,
-    "ath_date": "2026-11-13",
+    "ath": 484.6000061035156,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -193,8 +193,8 @@
     "initialized": true
   },
   "AV.L": {
-    "ath": 766.0,
-    "ath_date": "2026-12-08",
+    "ath": 767.7999877929688,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -508,8 +508,8 @@
     "initialized": true
   },
   "CS.PA": {
-    "ath": 48.040000915527344,
-    "ath_date": "2026-12-22",
+    "ath": 48.66999816894531,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -854,8 +854,8 @@
     "initialized": true
   },
   "HO.PA": {
-    "ath": 280.3999938964844,
-    "ath_date": "2026-12-22",
+    "ath": 283.20001220703125,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1321,8 +1321,8 @@
     "initialized": true
   },
   "MUV2.DE": {
-    "ath": 594.5999755859375,
-    "ath_date": "2026-11-05",
+    "ath": 597.5999755859375,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1505,8 +1505,8 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 493.75,
-    "ath_date": "2026-12-21",
+    "ath": 496.3299865722656,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1784,8 +1784,8 @@
     "initialized": true
   },
   "SGSN.SW": {
-    "ath": 106.5,
-    "ath_date": "2026-12-22",
+    "ath": 107.4000015258789,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2101,8 +2101,8 @@
     "initialized": true
   },
   "V": {
-    "ath": 439.7200012207031,
-    "ath_date": "2026-12-09",
+    "ath": 440.7101135253906,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2210,8 +2210,8 @@
     "initialized": true
   },
   "ZURN.SW": {
-    "ath": 686.0,
-    "ath_date": "2026-12-22",
+    "ath": 696.4000244140625,
+    "ath_date": "2026-12-23",
     "ath_disarmed": [],
     "initialized": true
   },
