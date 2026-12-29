@@ -193,8 +193,8 @@
     "initialized": true
   },
   "AV.L": {
-    "ath": 768.5999755859375,
-    "ath_date": "2026-12-24",
+    "ath": 770.4000244140625,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -508,8 +508,8 @@
     "initialized": true
   },
   "CS.PA": {
-    "ath": 48.84000015258789,
-    "ath_date": "2026-12-28",
+    "ath": 49.0099983215332,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -854,8 +854,8 @@
     "initialized": true
   },
   "HO.PA": {
-    "ath": 286.0,
-    "ath_date": "2026-12-28",
+    "ath": 287.3999938964844,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1321,8 +1321,8 @@
     "initialized": true
   },
   "MUV2.DE": {
-    "ath": 599.7999877929688,
-    "ath_date": "2026-12-28",
+    "ath": 600.5999755859375,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2207,8 +2207,8 @@
     "initialized": true
   },
   "ZURN.SW": {
-    "ath": 699.5999755859375,
-    "ath_date": "2026-12-28",
+    "ath": 700.0,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
