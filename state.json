@@ -193,7 +193,7 @@
     "initialized": true
   },
   "AV.L": {
-    "ath": 770.4000244140625,
+    "ath": 771.5999755859375,
     "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
@@ -514,8 +514,8 @@
     "initialized": true
   },
   "CSCO": {
-    "ath": 133.24000549316406,
-    "ath_date": "2026-12-24",
+    "ath": 134.32000732421875,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1505,8 +1505,8 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 503.19500732421875,
-    "ath_date": "2026-12-24",
+    "ath": 504.20001220703125,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
