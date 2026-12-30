@@ -125,8 +125,8 @@
     "initialized": true
   },
   "ALV.DE": {
-    "ath": 486.0,
-    "ath_date": "2026-12-28",
+    "ath": 486.3999938964844,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -444,8 +444,8 @@
     "initialized": true
   },
   "CME": {
-    "ath": 323.6300048828125,
-    "ath_date": "2026-12-02",
+    "ath": 323.6600036621094,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -508,13 +508,13 @@
     "initialized": true
   },
   "CS.PA": {
-    "ath": 49.0099983215332,
-    "ath_date": "2026-12-29",
+    "ath": 49.04999923706055,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
   "CSCO": {
-    "ath": 134.32000732421875,
+    "ath": 134.9499969482422,
     "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
@@ -1505,7 +1505,7 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 504.20001220703125,
+    "ath": 507.7099914550781,
     "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
@@ -1980,8 +1980,8 @@
     "initialized": true
   },
   "TMO": {
-    "ath": 728.27001953125,
-    "ath_date": "2026-12-24",
+    "ath": 729.6500244140625,
+    "ath_date": "2026-12-29",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -2207,8 +2207,8 @@
     "initialized": true
   },
   "ZURN.SW": {
-    "ath": 700.0,
-    "ath_date": "2026-12-29",
+    "ath": 702.5999755859375,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
