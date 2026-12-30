@@ -508,14 +508,14 @@
     "initialized": true
   },
   "CS.PA": {
-    "ath": 49.04999923706055,
+    "ath": 49.08000183105469,
     "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
   "CSCO": {
-    "ath": 134.9499969482422,
-    "ath_date": "2026-12-29",
+    "ath": 137.42999267578125,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -854,8 +854,8 @@
     "initialized": true
   },
   "HO.PA": {
-    "ath": 287.3999938964844,
-    "ath_date": "2026-12-29",
+    "ath": 288.1000061035156,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1505,8 +1505,8 @@
     "initialized": true
   },
   "PANW": {
-    "ath": 507.7099914550781,
-    "ath_date": "2026-12-29",
+    "ath": 524.1644897460938,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1573,12 +1573,9 @@
     "initialized": true
   },
   "PLTR": {
-    "ath": 209.0500030517578,
-    "ath_date": "2026-10-09",
-    "ath_disarmed": [
-      15,
-      25
-    ],
+    "ath": 209.9250030517578,
+    "ath_date": "2026-12-30",
+    "ath_disarmed": [],
     "initialized": true
   },
   "PM": {
