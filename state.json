@@ -444,8 +444,8 @@
     "initialized": true
   },
   "CME": {
-    "ath": 323.6600036621094,
-    "ath_date": "2026-12-29",
+    "ath": 324.2200012207031,
+    "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
   },
@@ -1573,7 +1573,7 @@
     "initialized": true
   },
   "PLTR": {
-    "ath": 209.9250030517578,
+    "ath": 212.9199981689453,
     "ath_date": "2026-12-30",
     "ath_disarmed": [],
     "initialized": true
